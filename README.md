@@ -11,13 +11,15 @@ The preview is intended to help prospective buyers review the dataset structure,
 
 👉 **[View Free Dataset Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1IaSk-AWto0bj-GiQGjFm-gZGH8yF82B5/edit?usp=sharing&ouid=101626046802781459639&rtpof=true&sd=true)**
 
-## 🚀 Get the Complete OFAC Sanctions Intelligence Dataset
+## 🚀 Get the Complete OFAC Sanctions Intelligence Dataset 🎉 SPECIAL LAUNCH OFFER — GET 10% OFF!
 
-Need the complete, analysis-ready dataset?
+Explore our complete OFAC Sanctions Reference Dataset with 19,391 SDN records, linked addresses, and aliases.
 
-The full commercial package provides structured OFAC sanctions reference data designed for research, compliance analytics, testing, and data workflows.
+Use discount code: OFAC10
 
-👉 **[Get the Full Dataset on Gumroad](https://italtitudes.gumroad.com/l/zkltfw)**
+<a href="https://italtitudes.gumroad.com/l/zkltfw/OFAC10">🛒 GET 10% OFF — BUY THE FULL DATASET</a>
+
+Limited-time promotional offer. Discount automatically applies through the link above.
 
 **Plug-and-Play:** No SQL setup or ETL scripts required. Start working with the data directly in Excel, Python, or R.
 
