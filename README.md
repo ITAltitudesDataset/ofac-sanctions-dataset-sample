@@ -396,3 +396,8 @@ Official U.S. government source data and IT Altitudes' original value-added mate
 - [Geothermal Electricity Capacity](https://github.com/ITAltitudesDataset/geothermal-electricity-capacity-dataset)
 
 **[Explore Our Complete Dataset Catalog](https://github.com/ITAltitudesDataset)**
+
+
+## Jupyter Notebook Preview Walkthrough
+
+Explore the dataset with a reproducible Python notebook: [OFAC_SDN_Preview_Exploration.ipynb](OFAC_SDN_Preview_Exploration.ipynb). The notebook uses only the public 50-row preview and includes dataset-specific exploratory analysis and limitations.
