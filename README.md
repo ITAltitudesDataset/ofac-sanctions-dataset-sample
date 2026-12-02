@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ITAltitudesDataset/sec-s1-ipo-filing-dataset-preview/main/assets/it-altitudes-portfolio-banner.svg" alt="IT Altitudes Inc. — Research-ready reference datasets" width="100%" />
+</p>
+
 
 # OFAC Sanctions (SDN) Reference Dataset — Buyer Preview
 
