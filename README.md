@@ -15,6 +15,16 @@ The preview is intended to help prospective buyers review the dataset structure,
 
 👉 **[View Free Dataset Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1IaSk-AWto0bj-GiQGjFm-gZGH8yF82B5/edit?usp=sharing&ouid=101626046802781459639&rtpof=true&sd=true)**
 
+## 🎬 OFAC Buyer Demo Video
+
+Watch the short IT Altitudes product walkthrough to see an overview of the OFAC Sanctions (SDN) Reference Dataset and its buyer-facing value.
+
+▶️ **[Watch the OFAC Buyer Demo Video (MP4)](IT_Altitudes_OFAC_Buyer_Demo_Final.mp4)**
+
+The video is provided as an informational product walkthrough. The dataset is a static reference snapshot—not a live sanctions-screening service, compliance certification, or independent sanctions-clearance determination.
+
+
+
 ## 🚀 Get the Complete OFAC Sanctions Intelligence Dataset 🎉 SPECIAL LAUNCH OFFER — GET 10% OFF!
 
 Explore our complete OFAC Sanctions Reference Dataset with 19,391 SDN records, linked addresses, and aliases.
