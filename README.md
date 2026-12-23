@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ofac-sdn-promotional-banner.svg" alt="IT Altitudes Inc. — Research-ready reference datasets" width="100%" />
+  <img src="assets/OFAC%20Sanctions%20Reference%20Dataset%20Banner.png" alt="IT Altitudes Inc. — Research-ready reference datasets" width="100%" />
 </p>
 
 
