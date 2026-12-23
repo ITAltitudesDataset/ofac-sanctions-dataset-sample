@@ -415,3 +415,12 @@ Official U.S. government source data and IT Altitudes' original value-added mate
 ## Jupyter Notebook Preview Walkthrough
 
 Explore the dataset with a reproducible Python notebook: [OFAC_SDN_Preview_Exploration.ipynb](OFAC_SDN_Preview_Exploration.ipynb). The notebook uses only the public 50-row preview and includes dataset-specific exploratory analysis and limitations.
+
+
+## Buyer Insights Page
+
+Want a concise overview of the sample's documented coverage, linked address and alias structure, and buyer evaluation questions?
+
+👉 **[Explore the OFAC SDN Buyer Insights page](BUYER_INSIGHTS.md)**
+
+The figures on that page describe the limited public preview and are identified as publisher-documented values, not independently recalculated metrics. The dataset remains a static historical reference snapshot, not a live sanctions-screening service.
